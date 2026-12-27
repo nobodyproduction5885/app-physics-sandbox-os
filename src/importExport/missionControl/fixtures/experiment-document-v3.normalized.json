@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 3,
+  "id": "legacy-experiment",
+  "title": "Legacy normalized experiment",
+  "universe": {
+    "simulationTime": 125,
+    "stepCount": 500,
+    "bodies": [
+      {
+        "id": "primary",
+        "mass": 1000,
+        "radius": 1,
+        "position": { "x": 0, "y": 0 },
+        "velocity": { "x": 0, "y": 0 }
+      }
+    ]
+  },
+  "simulation": {
+    "gravityStrength": 1,
+    "gravityExponent": 2,
+    "timestep": 0.01
+  }
+}

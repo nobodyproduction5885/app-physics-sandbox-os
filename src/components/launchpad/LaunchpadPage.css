@@ -1,0 +1,289 @@
+.launchpad {
+  display: grid;
+  min-width: 0;
+  gap: 1rem;
+  padding: clamp(0.75rem, 2vw, 1.5rem);
+}
+
+.launchpad__hero,
+.launchpad__panel,
+.launchpad__actions {
+  min-width: 0;
+  border: 1px solid color-mix(in srgb, var(--lab-border, #526076) 82%, transparent);
+  border-radius: 1rem;
+  background: color-mix(in srgb, var(--lab-surface, #111827) 94%, transparent);
+  box-shadow: 0 0.75rem 2rem rgb(0 0 0 / 14%);
+}
+
+.launchpad__hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(13rem, auto);
+  gap: 1.2rem;
+  align-items: center;
+  padding: clamp(1rem, 3vw, 2rem);
+  background:
+    radial-gradient(circle at 85% 15%, color-mix(in srgb, var(--lab-accent, #8fedcf) 18%, transparent), transparent 32%),
+    color-mix(in srgb, var(--lab-surface, #111827) 95%, transparent);
+}
+
+.launchpad h1,
+.launchpad h2,
+.launchpad h3,
+.launchpad p,
+.launchpad dl {
+  margin-top: 0;
+}
+
+.launchpad__hero h1 {
+  max-width: 18ch;
+  margin-bottom: 0.7rem;
+  font-size: clamp(2rem, 5vw, 4.3rem);
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+}
+
+.launchpad__hero p {
+  max-width: 66ch;
+  margin-bottom: 0;
+  color: var(--lab-muted, #aab6c7);
+  line-height: 1.6;
+}
+
+.launchpad__eyebrow {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: var(--lab-accent, #8fedcf);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.launchpad__authority-chip {
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.85rem;
+  border: 1px solid color-mix(in srgb, var(--lab-accent, #8fedcf) 42%, transparent);
+  border-radius: 0.75rem;
+  background: rgb(0 0 0 / 18%);
+}
+
+.launchpad__authority-chip span,
+.launchpad__source-grid span,
+.launchpad__action small {
+  color: var(--lab-muted, #aab6c7);
+  font-size: 0.78rem;
+  overflow-wrap: anywhere;
+}
+
+.launchpad__backdrop {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: grid;
+  place-items: start center;
+  padding: min(12vh, 5rem) max(0.75rem, 3vw);
+  overflow: auto;
+  background: rgb(3 8 18 / 76%);
+}
+
+.launchpad__dialog {
+  width: min(44rem, 100%);
+  max-height: min(76vh, 46rem);
+  padding: 1rem;
+  overflow: auto;
+  border: 1px solid var(--lab-border, #526076);
+  border-radius: 0.9rem;
+  background: var(--lab-surface, #111827);
+}
+
+.launchpad__dialog input {
+  width: 100%;
+  box-sizing: border-box;
+  margin-block: 0.6rem;
+  padding: 0.65rem;
+  color: inherit;
+  border: 1px solid var(--lab-border, #526076);
+  border-radius: 0.5rem;
+  background: var(--lab-surface-raised, #1d293d);
+}
+
+.launchpad__command-list {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.launchpad__command-list button {
+  display: grid;
+  gap: 0.2rem;
+  text-align: left;
+}
+
+.launchpad__command-list span,
+.launchpad__command-list code {
+  color: var(--lab-muted, #aab6c7);
+  overflow-wrap: anywhere;
+}
+
+.launchpad__breadcrumbs,
+.launchpad__button-row,
+.launchpad__section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  align-items: center;
+}
+
+.launchpad__breadcrumbs {
+  padding-inline: 0.25rem;
+  color: var(--lab-muted, #aab6c7);
+}
+
+.launchpad__announcement {
+  margin: 0;
+  padding: 0.75rem 0.9rem;
+  border-left: 0.25rem solid var(--lab-accent, #8fedcf);
+  background: color-mix(in srgb, var(--lab-accent, #8fedcf) 8%, transparent);
+  overflow-wrap: anywhere;
+}
+
+.launchpad__actions,
+.launchpad__panel {
+  padding: clamp(0.9rem, 2vw, 1.25rem);
+}
+
+.launchpad__section-heading {
+  justify-content: space-between;
+  align-items: start;
+}
+
+.launchpad__action-grid,
+.launchpad__source-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 0.75rem;
+}
+
+.launchpad__action,
+.launchpad__source-grid article {
+  display: grid;
+  min-width: 0;
+  gap: 0.55rem;
+  align-content: start;
+  padding: 0.85rem;
+  border: 1px solid color-mix(in srgb, var(--lab-border, #526076) 76%, transparent);
+  border-radius: 0.75rem;
+  background: color-mix(in srgb, var(--lab-surface-raised, #1d293d) 82%, transparent);
+}
+
+.launchpad__action > span {
+  color: var(--lab-accent, #8fedcf);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.launchpad__action--primary {
+  margin-block: 0.85rem;
+  padding: clamp(1rem, 2vw, 1.5rem);
+  border-color: color-mix(in srgb, var(--lab-accent, #8fedcf) 58%, var(--lab-border, #526076));
+  background: color-mix(in srgb, var(--lab-accent, #8fedcf) 10%, var(--lab-surface-raised, #1d293d));
+}
+
+.launchpad__action--primary h3 {
+  font-size: clamp(1.25rem, 2.5vw, 1.7rem);
+}
+
+.launchpad__more { margin-top: 1rem; min-width: 0; }
+.launchpad__more > summary,
+.launchpad__advanced > summary {
+  cursor: pointer;
+  padding: 0.65rem;
+  border: 1px solid var(--lab-border, #526076);
+  border-radius: 0.6rem;
+  font-weight: 700;
+}
+.launchpad__more[open] > summary,
+.launchpad__advanced[open] > summary { margin-bottom: 0.75rem; }
+.launchpad__more > p { color: var(--lab-muted, #aab6c7); }
+.launchpad__advanced { margin-top: 0.9rem; }
+.launchpad__status-note { line-height: 1.5; margin-bottom: 0.65rem; }
+.launchpad__status-note--warning {
+  padding: 0.65rem;
+  border-left: 0.25rem solid var(--lab-accent, #8fedcf);
+  background: color-mix(in srgb, var(--lab-accent, #8fedcf) 8%, transparent);
+}
+.launchpad__action p {
+  min-height: 3.2rem;
+  margin-bottom: 0;
+  line-height: 1.45;
+}
+
+.launchpad button {
+  min-height: 2.5rem;
+  max-width: 100%;
+  border: 1px solid color-mix(in srgb, var(--lab-border, #526076) 82%, transparent);
+  border-radius: 0.6rem;
+  padding: 0.5rem 0.75rem;
+  color: inherit;
+  background: color-mix(in srgb, var(--lab-accent, #8fedcf) 12%, var(--lab-surface-raised, #1d293d));
+  font: inherit;
+  cursor: pointer;
+}
+
+.launchpad button:hover:not(:disabled) { border-color: var(--lab-accent, #8fedcf); }
+.launchpad button:disabled { cursor: not-allowed; opacity: 0.55; }
+.launchpad button:focus-visible,
+.launchpad input:focus-visible,
+.launchpad summary:focus-visible { outline: 3px solid color-mix(in srgb, var(--lab-accent, #8fedcf) 70%, white); outline-offset: 2px; }
+
+.launchpad__two-column {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.launchpad__guide {
+  display: grid;
+  gap: 0.7rem;
+  padding-left: 1.35rem;
+}
+
+.launchpad__guide li span { display: block; margin-top: 0.18rem; color: var(--lab-muted, #aab6c7); }
+.launchpad__check { display: flex; gap: 0.55rem; align-items: start; margin-top: 0.9rem; line-height: 1.4; }
+
+.launchpad__metrics {
+  display: grid;
+  grid-template-columns: minmax(8rem, 0.8fr) minmax(0, 1.2fr);
+  gap: 0.45rem 0.75rem;
+}
+
+.launchpad__metrics dt,
+.launchpad__metrics dd { margin: 0; }
+.launchpad__metrics dt { color: var(--lab-muted, #aab6c7); }
+.launchpad__metrics dd { text-align: right; overflow-wrap: anywhere; }
+.launchpad__metrics--authority dd { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.82rem; }
+.launchpad__source-grid code { overflow-wrap: anywhere; color: var(--lab-accent, #8fedcf); }
+
+@media (max-width: 720px) {
+  .launchpad__hero,
+  .launchpad__two-column { grid-template-columns: 1fr; }
+  .launchpad__hero h1 { font-size: clamp(2rem, 12vw, 3.2rem); }
+}
+
+@media (max-width: 380px) {
+  .launchpad { padding: 0.45rem; }
+  .launchpad__metrics { grid-template-columns: 1fr; }
+  .launchpad__metrics dd { text-align: left; }
+  .launchpad__button-row > button { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .launchpad *, .launchpad *::before, .launchpad *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

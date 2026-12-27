@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Physics Sandbox Mission Control">
+  <rect width="512" height="512" rx="112" fill="#0b1020"/>
+  <circle cx="256" cy="256" r="150" fill="none" stroke="#7dd3fc" stroke-width="24"/>
+  <circle cx="256" cy="256" r="46" fill="#f8fafc"/>
+  <circle cx="386" cy="181" r="28" fill="#fbbf24"/>
+  <path d="M112 364c85-46 203-39 288 17" fill="none" stroke="#34d399" stroke-width="22" stroke-linecap="round"/>
+</svg>

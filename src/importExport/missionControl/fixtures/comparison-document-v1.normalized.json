@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "id": "legacy-comparison",
+  "control": { "experimentId": "control", "launchSpeed": 1 },
+  "variant": { "experimentId": "variant", "launchSpeed": 1.1 }
+}

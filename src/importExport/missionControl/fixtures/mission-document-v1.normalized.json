@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "legacy-mission",
+  "title": "Legacy challenge mission",
+  "startingUniverse": {
+    "simulationTime": 0,
+    "bodies": [
+      { "id": "primary", "mass": 1000, "radius": 1, "position": { "x": 0, "y": 0 }, "velocity": { "x": 0, "y": 0 } }
+    ]
+  }
+}

@@ -1,0 +1,385 @@
+.orbital-lab-shell {
+  --lab-bg: #060914;
+  --lab-surface: rgba(10, 17, 37, 0.9);
+  --lab-surface-raised: rgba(21, 33, 67, 0.96);
+  --lab-border: rgba(153, 190, 252, 0.22);
+  --lab-text: #f4f7ff;
+  --lab-muted: #a9b7cf;
+  --lab-focus: #79dffd;
+  --lab-accent: #85e4ff;
+  min-height: 100%;
+  color: var(--lab-text);
+  background:
+    radial-gradient(circle at 15% 0%, rgba(65, 125, 214, 0.2), transparent 34rem),
+    radial-gradient(circle at 92% 100%, rgba(93, 56, 179, 0.14), transparent 30rem),
+    var(--lab-bg);
+  border: 1px solid var(--lab-border);
+  border-radius: 18px;
+  overflow: clip;
+}
+
+.orbital-lab-shell[data-theme="solar"] {
+  --lab-bg: #180b0e;
+  --lab-surface: rgba(47, 18, 24, 0.9);
+  --lab-surface-raised: rgba(82, 31, 38, 0.96);
+  --lab-border: rgba(255, 187, 141, 0.26);
+  --lab-text: #fff7ed;
+  --lab-muted: #e3bfaf;
+  --lab-focus: #ffbf71;
+  --lab-accent: #ffc670;
+}
+
+.orbital-lab-shell[data-theme="paper"] {
+  --lab-bg: #f4f1e8;
+  --lab-surface: rgba(255, 255, 252, 0.94);
+  --lab-surface-raised: rgba(246, 244, 238, 0.98);
+  --lab-border: rgba(50, 69, 97, 0.28);
+  --lab-text: #172334;
+  --lab-muted: #526277;
+  --lab-focus: #006f91;
+  --lab-accent: #087a98;
+}
+
+.orbital-lab-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.1rem 1.25rem;
+  border-bottom: 1px solid var(--lab-border);
+  background: linear-gradient(100deg, color-mix(in srgb, var(--lab-surface-raised) 82%, transparent), transparent);
+}
+
+.orbital-lab-header h1,
+.orbital-lab-header p {
+  margin: 0;
+}
+
+.orbital-lab-header h1 {
+  font-size: clamp(1.08rem, 1.8vw, 1.35rem);
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+}
+
+.orbital-lab-header > div > p:last-child {
+  max-width: 60ch;
+  margin-top: 0.3rem;
+  color: var(--lab-muted);
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+.orbital-lab-eyebrow {
+  color: var(--lab-accent);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.orbital-lab-status {
+  flex: 0 0 auto;
+  min-width: 5.5rem;
+  padding: 0.42rem 0.65rem;
+  border: 1px solid var(--lab-border);
+  border-radius: 999px;
+  background: var(--lab-surface);
+  color: var(--lab-muted);
+  font-size: 0.78rem;
+  text-align: center;
+}
+
+.orbital-lab-layout {
+  display: grid;
+  grid-template-columns: minmax(13.25rem, 16rem) minmax(0, 1fr) minmax(16rem, 20rem);
+  min-height: min(72vh, 52rem);
+}
+
+.orbital-lab-tools-pane,
+.orbital-lab-inspector-pane {
+  min-width: 0;
+  overflow: auto;
+  background: color-mix(in srgb, var(--lab-surface) 88%, transparent);
+}
+
+.orbital-lab-tools-pane {
+  border-right: 1px solid var(--lab-border);
+}
+
+.orbital-lab-inspector-pane {
+  border-left: 1px solid var(--lab-border);
+}
+
+.orbital-lab-canvas-pane {
+  position: relative;
+  min-width: 0;
+  min-height: 28rem;
+  background: #050813;
+}
+
+.orbital-lab-canvas-pane > canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: inherit;
+}
+
+.orbital-lab-toolbar,
+.orbital-lab-preset-controls,
+.orbital-lab-inspector {
+  padding: 0.85rem;
+}
+
+.orbital-lab-toolbar {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.orbital-lab-toolbar-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+}
+
+.orbital-lab-tool-button,
+.orbital-lab-icon-button,
+.orbital-lab-preset-button {
+  min-height: 2.15rem;
+  border: 1px solid var(--lab-border);
+  border-radius: 8px;
+  background: var(--lab-surface-raised);
+  color: var(--lab-text);
+  cursor: pointer;
+}
+
+.orbital-lab-tool-button {
+  display: inline-flex;
+  flex: 1 1 5.75rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+  padding: 0.38rem 0.48rem;
+  font-size: 0.78rem;
+  text-align: left;
+}
+
+.orbital-lab-tool-button[aria-pressed="true"],
+.orbital-lab-preset-button[aria-pressed="true"] {
+  border-color: var(--lab-accent);
+  background: color-mix(in srgb, var(--lab-accent) 18%, var(--lab-surface-raised));
+  box-shadow: inset 2px 0 0 var(--lab-accent);
+}
+
+.orbital-lab-tool-button kbd {
+  padding: 0.1rem 0.28rem;
+  border: 1px solid var(--lab-border);
+  border-radius: 4px;
+  color: var(--lab-muted);
+  font-size: 0.65rem;
+}
+
+.orbital-lab-icon-button,
+.orbital-lab-preset-button {
+  padding: 0.38rem 0.55rem;
+  font-size: 0.76rem;
+}
+
+.orbital-lab-tool-button:hover:not(:disabled),
+.orbital-lab-icon-button:hover:not(:disabled),
+.orbital-lab-preset-button:hover:not(:disabled) {
+  border-color: color-mix(in srgb, var(--lab-accent) 78%, var(--lab-border));
+}
+
+.orbital-lab-tool-button:focus-visible,
+.orbital-lab-icon-button:focus-visible,
+.orbital-lab-preset-button:focus-visible,
+.orbital-lab-overlay-toggle input:focus-visible {
+  outline: 2px solid var(--lab-focus);
+  outline-offset: 2px;
+}
+
+.orbital-lab-tool-button:disabled,
+.orbital-lab-icon-button:disabled,
+.orbital-lab-preset-button:disabled,
+.orbital-lab-overlay-toggle input:disabled {
+  cursor: not-allowed;
+  opacity: 0.46;
+}
+
+.orbital-lab-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.65rem;
+}
+
+.orbital-lab-section-heading h2 {
+  margin: 0;
+  color: var(--lab-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.orbital-lab-section-heading span {
+  color: var(--lab-accent);
+  font-size: 0.72rem;
+}
+
+.orbital-lab-preset-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.38rem;
+}
+
+.orbital-lab-preset-button {
+  min-width: 0;
+  padding-inline: 0.25rem;
+}
+
+.orbital-lab-overlay-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  gap: 0.3rem 0.65rem;
+  margin-top: 0.75rem;
+}
+
+.orbital-lab-overlay-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.38rem;
+  min-width: 0;
+  color: var(--lab-muted);
+  font-size: 0.75rem;
+  line-height: 1.25;
+}
+
+.orbital-lab-overlay-toggle input {
+  accent-color: var(--lab-focus);
+}
+
+.orbital-lab-inspector-summary,
+.orbital-lab-empty-state {
+  margin: 0 0 0.8rem;
+  color: var(--lab-muted);
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+
+.orbital-lab-live-dot {
+  width: 0.48rem;
+  height: 0.48rem;
+  border-radius: 50%;
+  background: #8fedcf;
+  box-shadow: 0 0 0.65rem #8fedcf;
+}
+
+.orbital-lab-metrics {
+  display: grid;
+  gap: 0.44rem;
+  margin: 0;
+}
+
+.orbital-lab-metric {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.16rem 0.5rem;
+  padding: 0.48rem 0.55rem;
+  border: 1px solid color-mix(in srgb, var(--lab-border) 75%, transparent);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--lab-surface-raised) 72%, transparent);
+}
+
+.orbital-lab-metric dt,
+.orbital-lab-metric dd {
+  margin: 0;
+  font-size: 0.78rem;
+}
+
+.orbital-lab-metric dt {
+  color: var(--lab-muted);
+}
+
+.orbital-lab-metric dd {
+  color: var(--lab-text);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.orbital-lab-metric small {
+  grid-column: 1 / -1;
+  color: var(--lab-muted);
+  font-size: 0.69rem;
+  line-height: 1.35;
+}
+
+.orbital-lab-metric-warning {
+  border-color: rgba(255, 190, 102, 0.58);
+}
+
+.orbital-lab-metric-unavailable dd {
+  color: var(--lab-muted);
+}
+
+.orbital-lab-inspector-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.8rem;
+}
+
+@media (max-width: 1000px) {
+  .orbital-lab-layout {
+    grid-template-columns: minmax(13rem, 16rem) minmax(0, 1fr);
+  }
+
+  .orbital-lab-inspector-pane {
+    grid-column: 1 / -1;
+    border-top: 1px solid var(--lab-border);
+    border-left: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .orbital-lab-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .orbital-lab-layout {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .orbital-lab-tools-pane,
+  .orbital-lab-inspector-pane {
+    border: 0;
+    border-bottom: 1px solid var(--lab-border);
+  }
+
+  .orbital-lab-tools-pane {
+    order: 2;
+  }
+
+  .orbital-lab-canvas-pane {
+    order: 1;
+    min-height: 55vh;
+  }
+
+  .orbital-lab-inspector-pane {
+    order: 3;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbital-lab-shell *,
+  .orbital-lab-shell *::before,
+  .orbital-lab-shell *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "Physics Sandbox OS Mission Control",
+  "short_name": "Physics Sandbox",
+  "description": "Offline-capable orbital laboratory and mission-planning workspace.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#0b1020",
+  "background_color": "#0b1020",
+  "categories": ["education", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/mission-control-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

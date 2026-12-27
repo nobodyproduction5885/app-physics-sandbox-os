@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 3,
+  "id": "legacy-studio",
+  "sourceExperimentId": "legacy-experiment",
+  "baselineDefinition": {
+    "forceModel": {
+      "gravity": { "kind": "power-law", "strength": 1, "exponent": 2, "softening": 0 }
+    },
+    "runtime": { "timestep": 0.01, "substeps": 4 }
+  },
+  "latestSnapshot": {
+    "time": 125,
+    "step": 2000
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "modelVersion": "nbody-toy-v1",
+  "name": "Legacy portable experiment",
+  "simulationTime": 125,
+  "bodies": [
+    {
+      "id": "primary",
+      "mass": 1000,
+      "radius": 1,
+      "position": { "x": 0, "y": 0 },
+      "velocity": { "x": 0, "y": 0 }
+    }
+  ]
+}

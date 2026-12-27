@@ -1,0 +1,244 @@
+.scenario-foundry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  gap: 0.9rem;
+}
+
+.scenario-foundry > * {
+  min-width: 0;
+}
+
+.scenario-foundry__hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(15rem, 0.6fr);
+  gap: 1rem;
+  align-items: end;
+  padding: clamp(0.9rem, 2vw, 1.35rem);
+  border: 1px solid var(--mission-os-border);
+  border-radius: 0.85rem;
+  background:
+    radial-gradient(circle at 85% 10%, color-mix(in srgb, var(--lab-accent, #8fedcf) 18%, transparent), transparent 42%),
+    color-mix(in srgb, var(--lab-surface, #111827) 94%, transparent);
+}
+
+.scenario-foundry__hero h2,
+.scenario-foundry__action-card h3 {
+  margin: 0;
+}
+
+.scenario-foundry__hero p {
+  max-width: 68ch;
+  margin-bottom: 0;
+  line-height: 1.55;
+}
+
+.scenario-foundry__scenario-picker {
+  display: grid;
+  gap: 0.4rem;
+  font-weight: 700;
+}
+
+.scenario-foundry__scenario-picker select {
+  width: 100%;
+  border: 1px solid var(--mission-os-border);
+  border-radius: 0.55rem;
+  padding: 0.65rem;
+  color: inherit;
+  background: var(--lab-surface-raised, #1d293d);
+}
+
+.scenario-foundry__workspace-picker {
+  display: grid;
+  gap: 0.55rem;
+  padding: 0.75rem;
+  border: 1px solid var(--mission-os-border);
+  border-radius: 0.7rem;
+  background: color-mix(in srgb, var(--lab-surface, #111827) 94%, transparent);
+}
+
+.scenario-foundry__workspace-picker > label {
+  margin-top: 0;
+}
+
+.scenario-foundry__authority-summary,
+.scenario-foundry__form-grid {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.scenario-foundry__authority-summary > span {
+  display: grid;
+  gap: 0.15rem;
+  overflow-wrap: anywhere;
+}
+
+.scenario-foundry__authority-summary strong {
+  color: var(--lab-muted, #aab6c7);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.scenario-foundry label {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 0.6rem;
+  font-weight: 700;
+}
+
+.scenario-foundry input,
+.scenario-foundry textarea,
+.scenario-foundry select {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  border: 1px solid var(--mission-os-border);
+  border-radius: 0.5rem;
+  padding: 0.62rem;
+  color: inherit;
+  background: var(--lab-surface-raised, #1d293d);
+  font: inherit;
+}
+
+.scenario-foundry textarea {
+  min-height: 5.5rem;
+  resize: vertical;
+}
+
+.scenario-foundry__json {
+  min-height: 12rem !important;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace !important;
+  font-size: 0.78rem !important;
+}
+
+.scenario-foundry__inline-fields,
+.scenario-foundry__button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  align-items: end;
+}
+
+.scenario-foundry__inline-fields > label {
+  flex: 1 1 10rem;
+}
+
+.scenario-foundry__button-row {
+  margin-top: 0.65rem;
+}
+
+.scenario-foundry__artifact-list {
+  display: grid;
+  gap: 0.65rem;
+  padding-left: 0;
+  list-style: none;
+}
+
+.scenario-foundry__artifact-list li {
+  display: grid;
+  gap: 0.2rem;
+  overflow-wrap: anywhere;
+}
+
+.scenario-foundry__phases {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(7rem, 1fr));
+  gap: 0.35rem;
+  overflow-x: auto;
+  padding-bottom: 0.25rem;
+}
+
+.scenario-foundry__phases button {
+  display: grid;
+  gap: 0.15rem;
+  min-width: 7rem;
+  text-align: left;
+}
+
+.scenario-foundry__phases small {
+  color: var(--lab-muted, #aab6c7);
+  font-size: 0.68rem;
+}
+
+.scenario-foundry__identity {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+
+.scenario-foundry__identity > span {
+  display: grid;
+  min-width: 0;
+  gap: 0.2rem;
+  padding: 0.65rem;
+  border: 1px solid var(--mission-os-border);
+  border-radius: 0.6rem;
+  background: color-mix(in srgb, var(--lab-surface-raised, #1d293d) 75%, transparent);
+  overflow-wrap: anywhere;
+}
+
+.scenario-foundry__identity strong {
+  color: var(--lab-muted, #aab6c7);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.scenario-foundry__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.scenario-foundry__action-card {
+  min-height: 17rem;
+}
+
+.scenario-foundry__action-card > button {
+  margin-top: 0.65rem;
+  border-color: color-mix(in srgb, var(--lab-accent, #8fedcf) 72%, transparent);
+}
+
+.scenario-foundry__announcement {
+  min-width: 0;
+  margin: 0;
+  padding: 0.72rem 0.85rem;
+  border: 1px solid var(--mission-os-border);
+  border-left: 0.25rem solid var(--lab-accent, #8fedcf);
+  border-radius: 0.55rem;
+  background: color-mix(in srgb, var(--lab-surface, #111827) 96%, transparent);
+  box-shadow: 0 0.5rem 1.2rem rgb(0 0 0 / 18%);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 800px) {
+  .scenario-foundry__hero,
+  .scenario-foundry__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .scenario-foundry__button-row > button {
+    flex: 1 1 10rem;
+  }
+
+  .scenario-foundry__identity {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 380px) {
+  .scenario-foundry__identity {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scenario-foundry *,
+  .scenario-foundry *::before,
+  .scenario-foundry *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
