@@ -1,24 +1,34 @@
 # Physics Sandbox
 
-Build physics experiments and compare the effects of changing the inputs.
+**Fun project · Creative sandbox** · Source under review
 
-## Source overview
+Explore virtual physics scenarios and compare replay outcomes as you change inputs.
 
-The workspace includes `src/`.
+[Current scope](docs/STATUS.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
 
-See `package.json` for dependencies and toolchain settings.
+## Try a small example
 
-This source snapshot is under review. Some assets, datasets and local configuration may be absent. The checks below cover selected components. Full runtime behavior remains unverified.
+Start with [`src/App.shortcuts.test.tsx`](src/App.shortcuts.test.tsx).
 
-## Local data
+Choose a scenario, record the starting parameters and replay it without changing them. Compare a second run with one changed value. Numerical results depend on the simulation model.
 
-Keep personal workspaces, browser profiles, credentials, backups and exports outside this checkout. Use fictional test inputs. Review changes in a separate copy before sharing. Ignore rules cannot protect tracked files.
+## Scope and data
 
+Use the physics and replay tests to explore how changes affect a scenario. Quantitative accuracy requires separate validation.
 
-## Source checks
+Use fictional inputs in a separate workspace. Keep credentials, personal data, exports and backups outside the checkout.
 
-- Install dependencies with npm ci --ignore-scripts and run npm run build.
+## Check the source
+
+Use Node 24.18 or a compatible later 24.x release and npm. See [package scripts](package.json) for the available checks. Start in a clean checkout at the repository root.
+
+```sh
+npm ci --ignore-scripts
+npm run build
+```
+
+These checks cover selected components. See [validation boundaries](docs/STATUS.md) before using the results to assess a release.
 
 ## License
 
-Source-available evaluation. See the root license file for the applicable terms. Third-party material retains its own terms.
+[Source-available evaluation](LICENSE) applies to the original project material. Third-party components retain their own terms.
