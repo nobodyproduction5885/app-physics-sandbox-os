@@ -20,12 +20,14 @@ Use fictional inputs in a separate workspace. Keep credentials, personal data, e
 
 ## Check the source
 
-Use Node 24.18 or a compatible later 24.x release and npm. See [package scripts](package.json) for the available checks. Start in a clean checkout at the repository root.
+Use Node 24.18 or a compatible later 24.x release and npm. See [package scripts](package.json) for the full command list. Start in a clean checkout at the repository root.
 
 ```sh
 npm ci --ignore-scripts
 npm run build
 ```
+
+Use `npm run test:ci` to discover tests in the checkout. The report layout and product diagnostics test files are absent. Targeted runs for layouts, recovery, diagnostics and productization may cover fewer cases than their names suggest. Check the reported file list before relying on those results.
 
 These checks cover selected components. See [validation boundaries](docs/STATUS.md) before using the results to assess a release.
 
