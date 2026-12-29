@@ -27,7 +27,7 @@ npm ci --ignore-scripts
 npm run build
 ```
 
-Use `npm run test:ci` to discover tests in the checkout. The report layout and product diagnostics test files are absent. Targeted runs for layouts, recovery, diagnostics and productization may cover fewer cases than their names suggest. Check the reported file list before relying on those results.
+Use `npm run test:ci` to discover tests in the checkout. Run `npm run test:report-layouts` for row limits, ordering and saved layout integrity. The `test:recovery`, `test:diagnostics` and `test:productization` scripts also exercise backup validation, reset controls and the local support preview in a simulated browser.
 
 These checks cover selected components. See [validation boundaries](docs/STATUS.md) before using the results to assess a release.
 
